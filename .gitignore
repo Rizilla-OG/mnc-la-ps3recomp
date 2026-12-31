@@ -1,0 +1,16 @@
+# Your copy of the game and everything made from it. None of this may ever be committed.
+/game/
+/build/
+/downloads/
+*.elf
+*.ELF
+*.BIN
+*.self
+*.sprx
+*.pic
+*.rpf
+*.iso
+*.pkg
+*.AppImage
+*.log
+__pycache__/

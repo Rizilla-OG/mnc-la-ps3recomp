@@ -1,0 +1,20 @@
+# id Software style, same rules as OpenTech2: tabs, Allman braces, return type
+# on its own line. Applied to our code only (see .githooks/pre-commit), never to
+# generated/ or third_party/.
+BasedOnStyle: Microsoft
+UseTab: Always
+IndentWidth: 4
+TabWidth: 4
+BreakBeforeBraces: Allman
+ColumnLimit: 0
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: None
+AlwaysBreakAfterReturnType: TopLevelDefinitions
+PointerAlignment: Right
+SortIncludes: Never
+IndentCaseLabels: true
+SpaceAfterCStyleCast: false
+AlignAfterOpenBracket: DontAlign
+ContinuationIndentWidth: 4
+AlignTrailingComments: false
+AlignConsecutiveMacros: None

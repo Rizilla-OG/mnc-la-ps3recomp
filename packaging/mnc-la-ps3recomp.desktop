@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Midnight Club: Los Angeles
+Comment=The PS3 version as a native Linux program
+Exec=mnc-la-ps3recomp --launcher
+Icon=mnc-la-ps3recomp
+Terminal=false
+Categories=Game;
+StartupWMClass=mnc-la-ps3recomp
+Actions=play;
+
+[Desktop Action play]
+Name=Play without the launcher
+Exec=mnc-la-ps3recomp
