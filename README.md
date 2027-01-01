@@ -29,7 +29,7 @@ project by other people, it runs on Windows as well as Linux, and it will most l
 | | |
 |---|---|
 | Game | Your own copy of Midnight Club: Los Angeles **Complete Edition** for PS3 (BLUS30442), as a folder with `PS3_GAME` in it. Other releases won't work: the port is made for this exact program. |
-| Firmware | The official PS3 firmware, installed in [RPCS3](https://rpcs3.net). The game needs a file from it for its music and speech. RPCS3 also decrypts the game's program for you. |
+| Firmware | The official PS3 firmware, installed in [RPCS3](https://rpcs3.net). The game needs a file from it for its music and speech. RPCS3 also decrypts the game's eboot for you. |
 | System | 64-bit Linux with a recent Vulkan driver. |
 | CPU | One with AVX2, so Intel Haswell, AMD Zen or anything newer. More and faster cores help a lot. |
 | Graphics card | Any with good Vulkan support. We've only been able to test on AMD so far. |
