@@ -1,4 +1,6 @@
-# mnc-la-ps3recomp
+<h1><img src="docs/banner.png" alt="mnc-la-ps3recomp"></h1>
+
+<sub>Temporary logo for now.</sub>
 
 **The PS3 version of Midnight Club: Los Angeles, as a native Linux program.**
 
