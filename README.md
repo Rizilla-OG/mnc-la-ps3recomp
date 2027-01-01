@@ -8,6 +8,8 @@ code we wrote ourselves, which is where most of the speed and all of the new opt
 
 There are no game files in here, and there never will be. You need your own copy of the game.
 
+**Want to talk about it or ask something?** Come and join us [on Discord](https://discord.gg/rqu2KRssBP).
+
 ## Please read this first
 
 **This is a young project.** You can start it, drive around the city, race, watch the cutscenes and save your career, but you
@@ -275,6 +277,9 @@ If the game hangs, run this **while it's still hanging**, then add the file it m
 ```sh
 echo dump > ~/.local/share/mnc-la-ps3recomp/logs/threads.txt     # makes threads.txt.out next to it
 ```
+
+Not sure if it's a bug? Ask [on Discord](https://discord.gg/rqu2KRssBP) first. An issue is still the best place for the report itself, because it doesn't get
+lost in the chat.
 
 Logs have the paths of your folders in them, so your user name may be in there. Please don't attach any files from the game, your
 firmware or your keys. We can't use them, and we'd have to delete the issue.
