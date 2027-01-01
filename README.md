@@ -22,7 +22,7 @@ very busy. All of that has to be done by your CPU now, on top of the game itself
 a PC, and it needs a lot less hardware for the same picture.
 
 **Do you own the Xbox 360 version?** Then have a look at [LARecomp](https://github.com/mzzvxm/LARecomp) first. It's a separate
-project by other people, it runs on Windows as well as Linux, and it will most likely run better on your machine than this one.
+project, it runs on Windows as well as Linux, and it will most likely run better on your machine than this one.
 
 ## What you need
 
